@@ -1,12 +1,12 @@
 cask "arroxy" do
-  version "1.3.3"
+  version "1.4.0"
 
   on_arm do
-    sha256 "1e0575338d2b124892091008c21dd85e4799da4919a95c382c0242453d51b009"
+    sha256 "8c484a9af5af2d69929c5087e1015e8c18888ef03a0bbd91845b66af31347271"
     url "https://github.com/Arroxy/Arroxy/releases/download/v#{version}/Arroxy-mac-arm64.dmg"
   end
   on_intel do
-    sha256 "7bce6407e7e62767a7e0ce1c785c0f17d907ec471f2458dda31b2dc70dbe7134"
+    sha256 "19deb2d1b5f04252bd1b40d3d8b7ed16f8abbf025d3be51b8fd30d1e2daf52ba"
     url "https://github.com/Arroxy/Arroxy/releases/download/v#{version}/Arroxy-mac-x64.dmg"
   end
 
